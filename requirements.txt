@@ -1,0 +1,15 @@
+# Core
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+plotly>=5.20
+pyarrow>=15
+python-dotenv>=1.0
+# Live data sources (not needed for `make demo`)
+apify-client>=3.6,<4
+exa-py>=1.0
+yfinance>=0.2.40
+anthropic>=0.40
+# Dev
+pytest>=8
+ruff>=0.5

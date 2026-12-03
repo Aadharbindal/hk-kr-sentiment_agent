@@ -1,0 +1,15 @@
+[project]
+name = "hk-kr-sentiment-agent"
+version = "0.1.0"
+description = "Social sentiment next-bar price prediction for HKEX and KRX stocks"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

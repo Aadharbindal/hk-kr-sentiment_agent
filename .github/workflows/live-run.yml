@@ -1,0 +1,137 @@
+name: Live run (Apify + Exa + Yahoo)
+
+# Runs the real pipeline on GitHub's servers. Start it from the Actions tab
+# ("Run workflow"). It needs these repository secrets:
+#   APIFY_TOKEN, EXA_API_KEY            (required)
+#   ANTHROPIC_API_KEY                   (optional, only for scorer=llm)
+# The run commits reports/ and data/snapshot/ (for `make replay`) and publishes the report.
+on:
+  workflow_dispatch:
+    inputs:
+      scorer:
+        description: "Sentiment scorer. auto = compare free models on hand labels and use the best"
+        type: choice
+        options: [auto, hybrid, nli, lexicon, llm]
+        default: auto
+      price_source:
+        description: "Price bars: yahoo (free) or apify (~1 USD, cross-checked against Yahoo)"
+        type: choice
+        options: [yahoo, apify]
+        default: yahoo
+      scale:
+        description: "Scraping volume: standard (~2-4 USD) or large (more LIHKG replies and Telegram posts, ~6-8 USD)"
+        type: choice
+        options: [standard, large]
+        default: standard
+
+permissions:
+  contents: write   # commit the report back to the repo
+  pages: write      # publish the report on GitHub Pages
+  id-token: write
+
+concurrency:
+  group: live-run
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Install the multilingual sentiment model's dependencies
+        if: inputs.scorer != 'lexicon' && inputs.scorer != 'llm'
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-nli.txt
+
+      - uses: actions/cache@v4
+        if: inputs.scorer != 'lexicon' && inputs.scorer != 'llm'
+        with:
+          path: ~/.cache/huggingface
+          key: hf-models-v2
+
+      # Raw API responses and sentiment scores are cached between runs, so a re-run never
+      # re-spends credits or re-scores a post. Saved even if a later step fails.
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+
+      - name: Run pipeline
+        shell: bash   # enables pipefail, so a failing pipeline fails the job despite `tee`
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PRICE_SOURCE: ${{ inputs.price_source }}
+          # "large" scale: read more LIHKG replies and more Telegram posts per keyword.
+          LIHKG_TOP_THREADS: ${{ inputs.scale == 'large' && '6' || '3' }}
+          LIHKG_MAX_REPLIES: ${{ inputs.scale == 'large' && '250' || '100' }}
+          TELEGRAM_MAX_PER_KEYWORD: ${{ inputs.scale == 'large' && '40' || '15' }}
+        run: python -m sentiment_agent.run_pipeline --scorer ${{ inputs.scorer }} 2>&1 | tee reports/run_log.txt
+
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+
+      # If the pipeline fails, still publish its log so the error can be read without signing in.
+      - name: Commit the log of a failed run
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p logs && cp reports/run_log.txt "logs/failed_run_${{ github.run_number }}.txt"
+          git add logs/
+          git commit -m "Log of failed live run #${{ github.run_number }}"
+          git push
+
+      - name: Regenerate the README Results section from the new CSVs
+        run: python -m sentiment_agent.report.readme_results
+
+      - name: Commit report and results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/ data/snapshot/ README.md
+          git commit -m "Live run results ($(date -u +%Y-%m-%dT%H:%MZ), scorer=${{ inputs.scorer }}, prices=${{ inputs.price_source }})" || echo "nothing to commit"
+          git push
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-run-data
+          path: |
+            data/processed/
+            reports/
+
+      - name: Prepare GitHub Pages site
+        run: |
+          mkdir -p site
+          cp reports/report.html site/index.html
+          cp reports/report_demo.html site/demo.html 2>/dev/null || true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy-pages:
+    needs: run
+    runs-on: ubuntu-latest
+    continue-on-error: true   # Pages must be enabled once in Settings > Pages > Source: GitHub Actions
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

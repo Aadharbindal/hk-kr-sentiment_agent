@@ -1,0 +1,6 @@
+# Extra packages for `--scorer nli` (free multilingual sentiment model).
+# Install torch first from the CPU index to avoid multi-GB CUDA wheels:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers>=4.44,<5
+sentencepiece>=0.2
+protobuf>=4

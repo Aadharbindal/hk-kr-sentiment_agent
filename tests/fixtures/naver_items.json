@@ -1,0 +1,7 @@
+[
+ {"type": "post", "stockCode": "005930", "stockName": "삼성전자", "market": "KOSPI", "postId": "312345678",
+  "url": "https://finance.naver.com/item/board_read.naver?code=005930&nid=312345678", "title": "삼성전자 반등 가즈아",
+  "text": "저점 매수 했습니다", "writtenAt": "2026-12-01T10:15:00+09:00", "author": "abc****", "authorProfileId": "p123",
+  "isHolderVerified": true, "views": 152, "likes": 7, "dislikes": 1, "imageCount": 0},
+ {"type": "notice", "stockCode": "035720", "code": "no_results", "message": "No posts in range"}
+]
