@@ -1,0 +1,41 @@
+source,exchange,ticker,post_id,ts_utc,text,likes,dislikes,reposts,views,author_followers,holder_verified,sentiment,direction,confidence,is_relevant,author_position,bar_end_utc
+lihkg,HKEX,1810,lihkg-1356,2026-11-26 06:18:58.661515+00:00,"小米 looking strong, adding more 加倉",9,0,1,225,101,False,1.0,bullish,0.6666666666666666,False,long,2026-11-26 07:00:00+00:00
+telegram,HKEX,0700,telegram-50,2026-11-19 02:41:28.107062+00:00,"騰訊 earnings beat, very bullish",2,0,2,198,300,False,1.0,bullish,1.0,True,none,2026-11-19 03:30:00+00:00
+lihkg,HKEX,0005,lihkg-1534,2026-11-19 06:02:03.671476+00:00,"滙豐 looking strong, adding more 加倉",1,3,1,214,16,False,1.0,bullish,0.6666666666666666,False,long,2026-11-19 07:00:00+00:00
+telegram,HKEX,0700,telegram-99,2026-11-20 07:25:29.769644+00:00,"騰訊 looks weak, sold everything",2,0,1,213,131,False,-1.0,bearish,0.6666666666666666,False,short,2026-11-20 08:00:00+00:00
+lihkg,HKEX,0005,lihkg-1602,2026-11-23 06:30:19.578611+00:00,"滙豐 earnings beat, very bullish",0,0,2,182,75,False,1.0,bullish,1.0,True,none,2026-11-23 07:00:00+00:00
+telegram,HKEX,0005,telegram-1469,2026-11-18 02:14:07.790026+00:00,"滙豐 looking strong, adding more 加倉",6,0,1,160,361,False,1.0,bullish,0.6666666666666666,False,long,2026-11-18 02:30:00+00:00
+telegram,HKEX,1810,telegram-1101,2026-11-19 02:32:43.861764+00:00,"小米 breakout soon, bought calls",7,3,0,191,97,False,1.0,bullish,1.0,False,long,2026-11-19 03:30:00+00:00
+telegram,HKEX,1810,telegram-1172,2026-11-20 06:26:01.348868+00:00,小米 跌定 走先 short,7,3,0,201,6,False,-1.0,bearish,1.0,True,short,2026-11-20 07:00:00+00:00
+lihkg,HKEX,0700,lihkg-320,2026-12-01 07:30:05.516074+00:00,騰訊 오늘 어때요,4,1,0,210,108,False,0.0,neutral,0.0,False,none,2026-12-01 08:00:00+00:00
+telegram,HKEX,0005,telegram-1679,2026-11-25 07:20:26.507642+00:00,"滙豐 earnings beat, very bullish",6,0,3,217,150,False,1.0,bullish,1.0,True,none,2026-11-25 08:00:00+00:00
+lihkg,HKEX,9988,lihkg-529,2026-11-26 02:15:53.560367+00:00,anyone watching 阿里巴巴 today?,5,0,0,172,477,False,0.0,neutral,0.0,False,none,2026-11-26 02:30:00+00:00
+telegram,HKEX,9988,telegram-635,2026-11-30 02:25:23.455674+00:00,阿里巴巴 劈價 好淡,3,1,0,192,241,False,-1.0,bearish,0.6666666666666666,False,none,2026-11-30 02:30:00+00:00
+lihkg,HKEX,0700,lihkg-123,2026-11-23 07:34:35.347089+00:00,"騰訊 looks weak, sold everything",7,0,1,202,34,False,-1.0,bearish,0.6666666666666666,False,short,2026-11-23 08:00:00+00:00
+telegram,HKEX,3690,telegram-941,2026-11-26 06:10:12.745001+00:00,美團 매도 하락 손절,4,0,1,208,398,False,-1.0,bearish,1.0,True,short,2026-11-26 07:00:00+00:00
+lihkg,HKEX,1810,lihkg-1297,2026-11-25 05:00:06.318061+00:00,"小米 looking strong, adding more 加倉",3,0,0,204,359,False,1.0,bullish,0.6666666666666666,False,long,2026-11-25 06:00:00+00:00
+lihkg,HKEX,9988,lihkg-658,2026-11-30 06:20:51.169162+00:00,"阿里巴巴 downgrade incoming, bearish",6,2,2,192,68,False,-1.0,bearish,1.0,False,none,2026-11-30 07:00:00+00:00
+telegram,HKEX,1810,telegram-1396,2026-11-27 03:40:07.569850+00:00,小米 매수 갑니다 상승,3,1,1,182,14,False,1.0,bullish,0.6666666666666666,True,long,2026-11-27 04:30:00+00:00
+lihkg,HKEX,1810,lihkg-1334,2026-11-26 02:41:44.343779+00:00,"小米 looking strong, adding more 加倉",5,4,1,186,591,False,1.0,bullish,0.6666666666666666,False,long,2026-11-26 03:30:00+00:00
+lihkg,HKEX,9988,lihkg-365,2026-11-19 03:50:24.955289+00:00,阿里巴巴 매도 하락 손절,2,3,2,186,17,False,-1.0,bearish,1.0,True,short,2026-11-19 04:30:00+00:00
+lihkg,HKEX,0005,lihkg-1470,2026-11-18 01:44:35.037048+00:00,anyone watching 滙豐 today?,1,4,0,201,30,False,0.0,neutral,0.0,False,none,2026-11-18 02:30:00+00:00
+lihkg,HKEX,0700,lihkg-307,2026-12-01 05:10:24.538024+00:00,騰訊 今日點睇,4,2,1,198,147,False,0.0,neutral,0.0,False,none,2026-12-01 06:00:00+00:00
+lihkg,HKEX,0700,lihkg-207,2026-11-26 06:07:08.568412+00:00,"騰訊 earnings beat, very bullish",5,0,1,208,209,False,1.0,bullish,1.0,True,none,2026-11-26 07:00:00+00:00
+telegram,HKEX,1810,telegram-1309,2026-11-25 07:44:42.862919+00:00,"小米 breakout soon, bought calls",6,1,6,216,7,False,1.0,bullish,1.0,False,long,2026-11-25 08:00:00+00:00
+telegram,HKEX,1810,telegram-1329,2026-11-26 03:26:02.629402+00:00,小米 매수 갑니다 상승,6,1,1,189,33,False,1.0,bullish,0.6666666666666666,True,long,2026-11-26 03:30:00+00:00
+telegram,HKEX,9988,telegram-407,2026-11-20 07:32:42.723241+00:00,阿里巴巴 flat again,3,1,2,190,735,False,0.0,neutral,0.0,False,none,2026-11-20 08:00:00+00:00
+lihkg,HKEX,1810,lihkg-1251,2026-11-24 01:41:20.301334+00:00,小米 好正 升定 long,3,1,1,179,20,False,1.0,bullish,1.0,True,none,2026-11-24 02:30:00+00:00
+telegram,HKEX,0005,telegram-1701,2026-11-26 04:19:46.662035+00:00,滙豐 flat again,6,0,1,203,136,False,0.0,neutral,0.0,False,none,2026-11-26 04:30:00+00:00
+telegram,HKEX,0005,telegram-1834,2026-12-01 07:03:36.413031+00:00,"滙豐 looking strong, adding more 加倉",2,0,3,188,285,False,1.0,bullish,0.6666666666666666,False,long,2026-12-01 08:00:00+00:00
+lihkg,HKEX,0005,lihkg-1790,2026-11-30 07:10:15.115054+00:00,"滙豐 downgrade incoming, bearish",5,1,1,192,3,False,-1.0,bearish,1.0,False,none,2026-11-30 08:00:00+00:00
+telegram,HKEX,0700,telegram-212,2026-11-26 06:36:40.026133+00:00,anyone watching 騰訊 today?,6,0,0,200,41,False,0.0,neutral,0.0,False,none,2026-11-26 07:00:00+00:00
+lihkg,HKEX,0005,lihkg-1812,2026-12-01 03:36:37.857492+00:00,anyone watching 滙豐 today?,6,3,0,190,13,False,0.0,neutral,0.0,False,none,2026-12-01 04:30:00+00:00
+lihkg,HKEX,3690,lihkg-1006,2026-11-30 06:32:25.458323+00:00,美團 flat again,6,0,1,195,209,False,0.0,neutral,0.0,False,none,2026-11-30 07:00:00+00:00
+telegram,HKEX,0700,telegram-89,2026-11-20 04:25:35.246733+00:00,"騰訊 breakout soon, bought calls",4,2,1,191,13,False,1.0,bullish,1.0,False,long,2026-11-20 04:30:00+00:00
+telegram,HKEX,1810,telegram-1075,2026-11-18 04:09:03.665166+00:00,小米 flat again,6,3,1,206,8,False,0.0,neutral,0.0,False,none,2026-11-18 04:30:00+00:00
+lihkg,HKEX,1810,lihkg-1407,2026-11-27 06:19:27.073711+00:00,anyone watching 小米 today?,5,1,1,240,311,False,0.0,neutral,0.0,False,none,2026-11-27 07:00:00+00:00
+lihkg,HKEX,9988,lihkg-540,2026-11-26 04:27:45.429862+00:00,"阿里巴巴 earnings beat, very bullish",1,2,0,203,110,False,1.0,bullish,1.0,True,none,2026-11-26 04:30:00+00:00
+lihkg,HKEX,3690,lihkg-706,2026-11-18 02:11:27.581427+00:00,美團 劈價 好淡,5,0,0,213,16,False,-1.0,bearish,0.6666666666666666,False,none,2026-11-18 02:30:00+00:00
+lihkg,HKEX,3690,lihkg-1049,2026-12-01 07:06:56.474280+00:00,"美團 looking strong, adding more 加倉",5,0,1,201,176,False,1.0,bullish,0.6666666666666666,False,long,2026-12-01 08:00:00+00:00
+telegram,HKEX,0005,telegram-1528,2026-11-19 05:10:32.277682+00:00,"滙豐 downgrade incoming, bearish",3,0,0,204,12,False,-1.0,bearish,1.0,False,none,2026-11-19 06:00:00+00:00
+telegram,HKEX,0005,telegram-1523,2026-11-19 03:18:20.317558+00:00,anyone watching 滙豐 today?,5,2,1,210,118,False,0.0,neutral,0.0,False,none,2026-11-19 03:30:00+00:00

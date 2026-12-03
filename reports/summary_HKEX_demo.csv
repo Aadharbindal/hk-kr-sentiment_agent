@@ -1,0 +1,6 @@
+exchange,ticker,name,current_price,mentions,mentions_by_source,first_post_utc,sentiment_score,direction,bull_pct,crowd_long_pct,verified_holder_posts,holder_sentiment,crowd_vs_news_divergence,suggested_position,support,resistance,pred_return_next_pct,pred_price_next,news_articles,news_sentiment
+HKEX,1810,Xiaomi,48.040324247939736,171,"lihkg:77, telegram:94",2026-11-18 01:31:09.001815+00:00,0.474,bullish,73.7,52.1,0,,False,long bias,47.79893315163833,48.293857066394494,0.184,48.128825895306264,4,0.5
+HKEX,3690,Meituan,127.37079916959611,153,"lihkg:86, telegram:67",2026-11-18 02:05:39.481118+00:00,0.307,bullish,65.4,39.1,0,,False,no position,127.09341200386541,127.71951763657188,-0.037,127.32354566613783,2,0.0
+HKEX,9988,Alibaba Group,80.45974350456113,146,"lihkg:78, telegram:68",2026-11-18 01:39:32.179417+00:00,0.11,neutral,55.5,26.1,0,,False,no position,80.17995723996951,80.60225232905852,0.105,80.54398118434106,8,0.0
+HKEX,0700,Tencent Holdings,430.1072561638072,127,"lihkg:67, telegram:60",2026-11-18 01:37:47.067076+00:00,0.307,bullish,65.4,38.9,0,,True,no position,427.04916168452877,430.68312555433414,-0.113,429.62090104623724,5,-0.6
+HKEX,0005,HSBC Holdings,93.59041529013787,120,"lihkg:62, telegram:58",2026-11-18 03:12:28.736489+00:00,0.033,neutral,51.7,23.7,0,,False,no position,93.4973245359747,94.25044331523988,0.12,93.70248872306522,6,0.0

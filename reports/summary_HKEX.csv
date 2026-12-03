@@ -1,0 +1,6 @@
+exchange,ticker,name,current_price,mentions,mentions_by_source,first_post_utc,sentiment_score,direction,bull_pct,crowd_long_pct,verified_holder_posts,holder_sentiment,crowd_vs_news_divergence,suggested_position,support,resistance,pred_return_next_pct,pred_price_next,news_articles,news_sentiment
+HKEX,3690,Meituan,64.94999694824219,14,telegram:14,2026-11-24 11:03:08+00:00,0.24,bullish,78.6,,0,,False,no position,64.6499989827474,65.04999923706055,-0.142,64.85769706954137,10,0.359
+HKEX,9988,Alibaba Group,86.19999694824219,11,"lihkg:2, telegram:9",2026-11-24 05:03:36+00:00,-0.009,neutral,36.4,,0,,False,no position,86.18333180745442,86.75,-0.215,86.01502993957227,10,0.232
+HKEX,0005,HSBC Holdings,132.1999969482422,7,"lihkg:5, telegram:2",2026-11-25 04:23:20+00:00,-0.033,neutral,28.6,0.0,0,,False,no position,132.03333028157553,132.33333333333334,-0.419,131.64553715433067,10,0.355
+HKEX,0700,Tencent Holdings,341.79998779296875,5,telegram:5,2026-11-26 09:01:42+00:00,-0.015,neutral,40.0,,0,,False,no position,339.8000030517578,342.7999979654948,-0.199,341.12022054550005,10,0.222
+HKEX,1810,Xiaomi,24.440000534057617,0,,,0.0,neutral,,,0,,False,no position,24.186667760213215,24.55333391825358,0.022,24.445436649647046,10,0.007

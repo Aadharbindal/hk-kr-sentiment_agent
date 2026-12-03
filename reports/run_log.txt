@@ -1,0 +1,119 @@
+2026-12-03 15:18:09,462 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-minilm-mood): 45 cached, 0 to score
+2026-12-03 15:18:09,466 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-minilm-price): 0 cached, 45 to score
+Device set to use cpu
+2026-12-03 15:18:18,943 WARNING transformers.pipelines.base: Device set to use cpu
+2026-12-03 15:18:21,296 INFO sentiment_agent.nlp.sentiment: nli-minilm-price progress: 45/45 in 12s
+2026-12-03 15:18:21,300 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-mdeberta-price): 0 cached, 45 to score
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Device set to use cpu
+2026-12-03 15:18:27,711 WARNING transformers.pipelines.base: Device set to use cpu
+2026-12-03 15:22:47,400 INFO sentiment_agent.nlp.sentiment: nli-mdeberta-price progress: 45/45 in 266s
+2026-12-03 15:22:47,404 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-multilingual-sentiment): 0 cached, 45 to score
+Device set to use cpu
+2026-12-03 15:22:52,418 WARNING transformers.pipelines.base: Device set to use cpu
+2026-12-03 15:22:55,701 INFO sentiment_agent.nlp.sentiment: clf-multilingual-sentiment progress: 45/45 in 8s
+2026-12-03 15:22:55,704 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-xlmr-twitter): 0 cached, 45 to score
+Device set to use cpu
+2026-12-03 15:23:07,692 WARNING transformers.pipelines.base: Device set to use cpu
+Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+2026-12-03 15:23:07,692 WARNING transformers.tokenization_utils_base: Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+2026-12-03 15:23:13,189 INFO sentiment_agent.nlp.sentiment: clf-xlmr-twitter progress: 45/45 in 17s
+2026-12-03 15:23:13,193 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-distilbert-student): 0 cached, 45 to score
+Device set to use cpu
+2026-12-03 15:23:17,620 WARNING transformers.pipelines.base: Device set to use cpu
+2026-12-03 15:23:20,840 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 45/45 in 8s
+2026-12-03 15:23:20,844 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-minilm-mood): 45 cached, 0 to score
+2026-12-03 15:23:20,847 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-minilm-mood): 45 cached, 0 to score
+2026-12-03 15:23:20,849 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-minilm-price): 45 cached, 0 to score
+2026-12-03 15:23:20,852 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-minilm-price): 45 cached, 0 to score
+2026-12-03 15:23:20,854 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-mdeberta-price): 45 cached, 0 to score
+2026-12-03 15:23:20,857 INFO sentiment_agent.nlp.sentiment: Model sentiment (nli-mdeberta-price): 45 cached, 0 to score
+2026-12-03 15:23:20,859 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-multilingual-sentiment): 45 cached, 0 to score
+2026-12-03 15:23:20,862 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-multilingual-sentiment): 45 cached, 0 to score
+2026-12-03 15:23:20,864 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-xlmr-twitter): 45 cached, 0 to score
+2026-12-03 15:23:20,866 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-xlmr-twitter): 45 cached, 0 to score
+2026-12-03 15:23:20,869 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-distilbert-student): 45 cached, 0 to score
+2026-12-03 15:23:20,871 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-distilbert-student): 45 cached, 0 to score
+2026-12-03 15:23:20,876 INFO sentiment_agent.evaluate_sentiment: Sentiment bake-off (n=45):
+                            scorer  accuracy_3_class  balanced_accuracy  accuracy_on_bullish_bearish  n
+    hybrid(clf-distilbert-student)             0.556              0.583                        0.533 45
+          hybrid(clf-xlmr-twitter)             0.622              0.567                        0.633 45
+hybrid(clf-multilingual-sentiment)             0.578              0.556                        0.533 45
+        hybrid(nli-mdeberta-price)             0.533              0.533                        0.600 45
+        clf-multilingual-sentiment             0.533              0.489                        0.467 45
+                           lexicon             0.489              0.478                        0.267 45
+          hybrid(nli-minilm-price)             0.467              0.472                        0.267 45
+                nli-mdeberta-price             0.444              0.467                        0.567 45
+           hybrid(nli-minilm-mood)             0.489              0.456                        0.400 45
+                  clf-xlmr-twitter             0.489              0.433                        0.533 45
+            clf-distilbert-student             0.333              0.372                        0.367 45
+                  nli-minilm-price             0.333              0.356                        0.067 45
+                   nli-minilm-mood             0.333              0.311                        0.233 45
+Selected: hybrid(clf-distilbert-student)
+2026-12-03 15:23:21,392 INFO pipeline: Sentiment scorer: hybrid(clf-distilbert-student)
+2026-12-03 15:23:21,411 INFO sentiment_agent.ingest.social: LIHKG: 35 threads found, reading replies of ['4184078', '4185307', '4184630']
+2026-12-03 15:23:21,423 INFO sentiment_agent.ingest.social: HKEX lihkg: 13 posts
+ticker
+0005    11
+9988     2
+2026-12-03 15:23:21,446 INFO sentiment_agent.ingest.social: HKEX telegram: 94 posts
+ticker
+0005    18
+0700    14
+1810     6
+3690    27
+9988    29
+2026-12-03 15:23:21,464 INFO sentiment_agent.ingest.exa_news: HKEX: 50 news articles
+2026-12-03 15:23:23,282 INFO pipeline: HKEX: 107 posts, 50 news, 525 bars
+2026-12-03 15:23:23,286 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-distilbert-student): 15 cached, 92 to score
+2026-12-03 15:23:31,470 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 92/92 in 8s
+2026-12-03 15:23:31,475 INFO pipeline: HKEX relevance filter (kept / scraped):
+          sum  size
+source             
+lihkg       7    13
+telegram   30    94
+2026-12-03 15:23:31,486 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-distilbert-student): 2 cached, 48 to score
+2026-12-03 15:23:35,020 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 48/48 in 4s
+2026-12-03 15:23:36,022 INFO pipeline: HKEX metrics:
+     model  n_test  mae_price  rmse_price  mape_pct  mae_return_bps  directional_acc  dir_acc_ci_low  dir_acc_ci_high
+     naive     430     0.7848      1.7813    0.6946         69.0829              NaN             NaN              NaN
+  momentum     430     1.2838      2.5544    1.1266        112.3045           0.4383          0.3903           0.4875
+price_only     430     0.8801      1.8033    0.7498         74.7098           0.5088          0.4598           0.5577
+price_sent     430     0.9842      2.2863    0.8780         87.4739           0.4962          0.4473           0.5452
+2026-12-03 15:23:36,039 INFO sentiment_agent.ingest.social: KRX naver: 750 posts
+ticker
+000660    150
+005380    150
+005930    150
+035420    150
+035720    150
+2026-12-03 15:23:36,057 INFO sentiment_agent.ingest.social: KRX telegram: 58 posts
+ticker
+000660    22
+005930    19
+035420     8
+035720     9
+2026-12-03 15:23:36,075 INFO sentiment_agent.ingest.exa_news: KRX: 50 news articles
+2026-12-03 15:23:37,118 INFO pipeline: KRX: 808 posts, 50 news, 445 bars
+2026-12-03 15:23:37,135 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-distilbert-student): 61 cached, 747 to score
+2026-12-03 15:23:43,828 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 128/747 in 7s
+2026-12-03 15:23:48,560 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 256/747 in 11s
+2026-12-03 15:23:55,932 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 384/747 in 19s
+2026-12-03 15:24:01,875 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 512/747 in 25s
+2026-12-03 15:24:07,422 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 640/747 in 30s
+2026-12-03 15:24:13,494 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 747/747 in 36s
+2026-12-03 15:24:13,505 INFO pipeline: KRX relevance filter (kept / scraped):
+          sum  size
+source             
+naver     750   750
+telegram   48    58
+2026-12-03 15:24:13,517 INFO sentiment_agent.nlp.sentiment: Model sentiment (clf-distilbert-student): 4 cached, 46 to score
+2026-12-03 15:24:15,828 INFO sentiment_agent.nlp.sentiment: clf-distilbert-student progress: 46/46 in 2s
+2026-12-03 15:24:16,654 INFO pipeline: KRX metrics:
+     model  n_test  mae_price  rmse_price  mape_pct  mae_return_bps  directional_acc  dir_acc_ci_low  dir_acc_ci_high
+     naive     350  4934.7143  13100.1130    1.0292        102.8807              NaN             NaN              NaN
+  momentum     350  8098.2214  19972.8344    1.6336        162.9639           0.4907          0.4367           0.5450
+price_only     350  5429.4203  13893.4621    1.1657        116.7976           0.4599          0.4064           0.5143
+price_sent     350  7821.0149  43824.0931    1.4181        142.0365           0.4506          0.3973           0.5051
+2026-12-03 15:24:17,157 INFO pipeline: Report written to /home/runner/work/hk-kr-sentiment-agent/hk-kr-sentiment-agent/reports/report.html

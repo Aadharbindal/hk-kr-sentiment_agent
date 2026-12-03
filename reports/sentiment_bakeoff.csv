@@ -1,0 +1,14 @@
+scorer,accuracy_3_class,balanced_accuracy,accuracy_on_bullish_bearish,n
+hybrid(clf-distilbert-student),0.556,0.583,0.533,45
+hybrid(clf-xlmr-twitter),0.622,0.567,0.633,45
+hybrid(clf-multilingual-sentiment),0.578,0.556,0.533,45
+hybrid(nli-mdeberta-price),0.533,0.533,0.6,45
+clf-multilingual-sentiment,0.533,0.489,0.467,45
+lexicon,0.489,0.478,0.267,45
+hybrid(nli-minilm-price),0.467,0.472,0.267,45
+nli-mdeberta-price,0.444,0.467,0.567,45
+hybrid(nli-minilm-mood),0.489,0.456,0.4,45
+clf-xlmr-twitter,0.489,0.433,0.533,45
+clf-distilbert-student,0.333,0.372,0.367,45
+nli-minilm-price,0.333,0.356,0.067,45
+nli-minilm-mood,0.333,0.311,0.233,45

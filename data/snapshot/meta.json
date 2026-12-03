@@ -1,0 +1,4 @@
+{
+ "taken_at_utc": "2026-12-03T15:24:16+00:00",
+ "scorer": "hybrid(clf-distilbert-student)"
+}

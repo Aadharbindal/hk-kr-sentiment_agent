@@ -1,0 +1,41 @@
+source,exchange,ticker,post_id,ts_utc,text,likes,dislikes,reposts,views,author_followers,holder_verified,sentiment,direction,confidence,is_relevant,author_position,bar_end_utc
+naver,KRX,005380,naver-1243,2026-12-01 01:29:18.606582+00:00,"현대차 earnings beat, very bullish",7,2,3,213,21,False,1.0,bullish,1.0,True,none,2026-12-01 02:00:00+00:00
+telegram,KRX,035420,telegram-1615,2026-11-26 05:56:38.487430+00:00,네이버 跌定 走先 short,3,0,0,215,17,False,-1.0,bearish,1.0,True,short,2026-11-26 06:00:00+00:00
+telegram,KRX,035420,telegram-1427,2026-11-23 01:10:53.051311+00:00,네이버 跌定 走先 short,8,1,1,202,5,False,-1.0,bearish,1.0,True,short,2026-11-23 02:00:00+00:00
+naver,KRX,035720,naver-1816,2026-11-19 00:00:15.224363+00:00,카카오 好正 升定 long,3,2,0,184,833,True,1.0,bullish,1.0,True,none,2026-11-19 01:00:00+00:00
+naver,KRX,005930,naver-40,2026-11-18 04:43:32.591485+00:00,"삼성전자 looking strong, adding more 加倉",1,1,2,196,102,False,1.0,bullish,0.6666666666666666,True,long,2026-11-18 05:00:00+00:00
+telegram,KRX,000660,telegram-830,2026-12-01 04:30:17.939999+00:00,SK하이닉스 今日點睇,6,4,2,208,232,False,0.0,neutral,0.0,False,none,2026-12-01 05:00:00+00:00
+naver,KRX,005930,naver-57,2026-11-18 06:51:02.071364+00:00,삼성전자 劈價 好淡,3,0,2,175,906,False,-1.0,bearish,0.6666666666666666,True,none,2026-11-18 07:00:00+00:00
+naver,KRX,000660,naver-486,2026-11-19 05:36:28.806951+00:00,"SK하이닉스 earnings beat, very bullish",6,0,0,209,45,False,1.0,bullish,1.0,True,none,2026-11-19 06:00:00+00:00
+naver,KRX,000660,naver-640,2026-11-25 00:09:23.720145+00:00,"SK하이닉스 downgrade incoming, bearish",1,1,0,216,45,False,-1.0,bearish,1.0,True,none,2026-11-25 01:00:00+00:00
+naver,KRX,035420,naver-1588,2026-11-26 01:55:54.845336+00:00,네이버 오늘 어때요,3,0,1,190,93,False,0.0,neutral,0.0,True,none,2026-11-26 02:00:00+00:00
+telegram,KRX,005380,telegram-1240,2026-12-01 00:27:04.321305+00:00,"현대차 downgrade incoming, bearish",9,0,2,180,45,False,-1.0,bearish,1.0,False,none,2026-12-01 01:00:00+00:00
+naver,KRX,035420,naver-1489,2026-11-24 01:23:17.981885+00:00,네이버 매도 하락 손절,6,2,1,198,143,False,-1.0,bearish,1.0,True,short,2026-11-24 02:00:00+00:00
+telegram,KRX,005380,telegram-1129,2026-11-26 05:22:17.357399+00:00,현대차 好正 升定 long,5,1,0,204,84,False,1.0,bullish,1.0,True,none,2026-11-26 06:00:00+00:00
+naver,KRX,005380,naver-928,2026-11-20 00:57:56.766582+00:00,현대차 매수 갑니다 상승,8,0,1,192,66,False,1.0,bullish,0.6666666666666666,True,long,2026-11-20 01:00:00+00:00
+naver,KRX,035420,naver-1428,2026-11-23 01:09:05.518273+00:00,네이버 오늘 어때요,3,2,1,202,1,False,0.0,neutral,0.0,True,none,2026-11-23 02:00:00+00:00
+telegram,KRX,035720,telegram-2106,2026-12-01 00:06:33.146739+00:00,카카오 今日點睇,9,3,0,204,2,False,0.0,neutral,0.0,False,none,2026-12-01 01:00:00+00:00
+telegram,KRX,035420,telegram-1657,2026-11-27 05:52:53.430578+00:00,네이버 flat again,8,1,1,192,149,False,0.0,neutral,0.0,False,none,2026-11-27 06:00:00+00:00
+naver,KRX,035420,naver-1587,2026-11-26 00:51:36.290685+00:00,"네이버 looking strong, adding more 加倉",4,0,1,199,2,False,1.0,bullish,0.6666666666666666,True,long,2026-11-26 01:00:00+00:00
+naver,KRX,035720,naver-1932,2026-11-24 02:33:39.788210+00:00,카카오 劈價 好淡,4,1,1,198,26,True,-1.0,bearish,0.6666666666666666,True,none,2026-11-24 03:00:00+00:00
+naver,KRX,035420,naver-1556,2026-11-25 04:07:58.219315+00:00,"네이버 looking strong, adding more 加倉",5,1,4,204,130,True,1.0,bullish,0.6666666666666666,True,long,2026-11-25 05:00:00+00:00
+telegram,KRX,035420,telegram-1749,2026-12-01 05:03:24.319434+00:00,anyone watching 네이버 today?,8,1,3,167,55,False,0.0,neutral,0.0,False,none,2026-12-01 06:00:00+00:00
+telegram,KRX,005930,telegram-361,2026-11-30 05:49:30.902892+00:00,삼성전자 매수 갑니다 상승,7,3,0,220,120,False,1.0,bullish,0.6666666666666666,True,long,2026-11-30 06:00:00+00:00
+telegram,KRX,035420,telegram-1730,2026-12-01 02:24:49.315169+00:00,"네이버 looking strong, adding more 加倉",1,0,2,208,124,False,1.0,bullish,0.6666666666666666,False,long,2026-12-01 03:00:00+00:00
+telegram,KRX,035420,telegram-1560,2026-11-25 05:52:34.002915+00:00,"네이버 looking strong, adding more 加倉",10,1,0,189,55,False,1.0,bullish,0.6666666666666666,False,long,2026-11-25 06:00:00+00:00
+telegram,KRX,005930,telegram-292,2026-11-27 01:45:03.293184+00:00,"삼성전자 looks weak, sold everything",2,0,3,192,119,False,-1.0,bearish,0.6666666666666666,False,short,2026-11-27 02:00:00+00:00
+telegram,KRX,035420,telegram-1372,2026-11-20 01:13:22.733063+00:00,네이버 매수 갑니다 상승,5,0,0,187,92,False,1.0,bullish,0.6666666666666666,True,long,2026-11-20 02:00:00+00:00
+naver,KRX,035720,naver-2104,2026-11-30 06:04:27.986962+00:00,카카오 跌定 走先 short,8,0,1,188,19,False,-1.0,bearish,1.0,True,short,2026-11-30 07:00:00+00:00
+telegram,KRX,000660,telegram-718,2026-11-27 00:18:24.699434+00:00,anyone watching SK하이닉스 today?,4,2,1,186,44,False,0.0,neutral,0.0,False,none,2026-11-27 01:00:00+00:00
+naver,KRX,035720,naver-2024,2026-11-27 00:35:16.750667+00:00,카카오 매수 갑니다 상승,6,1,0,195,998,False,1.0,bullish,0.6666666666666666,True,long,2026-11-27 01:00:00+00:00
+naver,KRX,000660,naver-447,2026-11-18 05:04:51.357605+00:00,"SK하이닉스 looking strong, adding more 加倉",7,1,0,192,227,False,1.0,bullish,0.6666666666666666,True,long,2026-11-18 06:00:00+00:00
+naver,KRX,005930,naver-19,2026-11-18 01:04:36.313881+00:00,"삼성전자 downgrade incoming, bearish",2,2,1,210,36,True,-1.0,bearish,1.0,True,none,2026-11-18 02:00:00+00:00
+naver,KRX,035720,naver-1905,2026-11-23 03:16:58.496606+00:00,anyone watching 카카오 today?,2,0,1,195,21,True,0.0,neutral,0.0,True,none,2026-11-23 04:00:00+00:00
+naver,KRX,000660,naver-728,2026-11-27 02:15:34.206387+00:00,SK하이닉스 매수 갑니다 상승,11,1,1,178,27,True,1.0,bullish,0.6666666666666666,True,long,2026-11-27 03:00:00+00:00
+telegram,KRX,005380,telegram-905,2026-11-19 01:53:03.839451+00:00,"현대차 earnings beat, very bullish",5,0,0,205,10,False,1.0,bullish,1.0,True,none,2026-11-19 02:00:00+00:00
+telegram,KRX,035720,telegram-2009,2026-11-26 01:34:41.672914+00:00,카카오 跌定 走先 short,6,1,0,194,181,False,-1.0,bearish,1.0,True,short,2026-11-26 02:00:00+00:00
+naver,KRX,005380,naver-1161,2026-11-27 02:07:22.468327+00:00,"현대차 breakout soon, bought calls",4,2,3,189,17,False,1.0,bullish,1.0,True,long,2026-11-27 03:00:00+00:00
+naver,KRX,035720,naver-1925,2026-11-24 00:00:45.958296+00:00,"카카오 downgrade incoming, bearish",3,0,2,165,30,True,-1.0,bearish,1.0,True,none,2026-11-24 01:00:00+00:00
+naver,KRX,035420,naver-1406,2026-11-20 05:40:16.233476+00:00,"네이버 earnings beat, very bullish",8,0,0,231,403,False,1.0,bullish,1.0,True,none,2026-11-20 06:00:00+00:00
+telegram,KRX,035420,telegram-1312,2026-11-18 02:06:31.808385+00:00,"네이버 looks weak, sold everything",7,0,3,181,65,False,-1.0,bearish,0.6666666666666666,False,short,2026-11-18 03:00:00+00:00
+telegram,KRX,005380,telegram-873,2026-11-18 03:29:09.743251+00:00,현대차 매수 갑니다 상승,8,2,1,218,40,False,1.0,bullish,0.6666666666666666,True,long,2026-11-18 04:00:00+00:00
