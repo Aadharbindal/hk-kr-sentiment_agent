@@ -26,3 +26,6 @@ docs/task.pdf
 
 # Local git bundles used to move commits
 *.bundle
+
+# Outputs of `make replay` (the committed live results stay the reference)
+reports/*_replay*

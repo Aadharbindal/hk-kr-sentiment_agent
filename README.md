@@ -5,7 +5,7 @@ adds recent news (via **Exa**), scores sentiment, aligns everything to price bar
 look-ahead**, and predicts each stock's **n+1 price** with walk-forward out-of-sample validation.
 It produces a ranked, interactive **visual report** per exchange.
 
-> **Live report:** https://aadharbindal.github.io/hk-kr-sentiment_agent/ (built by the `Live run` GitHub Action)
+> **Live report:** https://aadharbindal.github.io/hk-kr-sentiment_agent/ (published by GitHub Actions after each live run)
 >
 > **Reproduce the live results with no keys and no credits:** `make setup && make replay` (reruns sentiment,
 > alignment, model and report on the data saved by the last live run, `data/snapshot/`).
@@ -17,9 +17,9 @@ It produces a ranked, interactive **visual report** per exchange.
 
 | Brief requirement | Where |
 |---|---|
-| 5 assets per exchange, last 10 days, ticker/cashtag/keyword search | `config.py` (`keywords`), `ingest/social.py` |
+| 5 assets per exchange, last 10 days, ticker and keyword search | `config.py` (`keywords`: ticker codes, local names in Traditional/Simplified Chinese or Korean, nicknames); cashtags are rare on these forums |
 | ≥2 social sources per exchange via Apify | HKEX: **LIHKG + Telegram** · KRX: **Naver 종목토론실 + Telegram** (`docs/ACTORS.md`) |
-| Timestamps (UTC), text, likes, reposts, views, author followers | `schemas.POST_COLUMNS`, `ingest/social.normalise_items` |
+| Timestamps (UTC), text, likes, reposts, views, author followers | `schemas.POST_COLUMNS`, `ingest/social.py` (one normaliser per actor) |
 | Align posts with price bars | `features/align.py` |
 | News sentiment via Exa | `ingest/exa_news.py` |
 | Per ticker: name, price, sentiment, direction, position, support/resistance | `report/summary.py` |
@@ -43,11 +43,12 @@ It produces a ranked, interactive **visual report** per exchange.
 ## Architecture
 
 ```
-Apify actors ──► ingest/social.py ─┐
-Exa API ───────► ingest/exa_news ──┼─► nlp/sentiment ─► features/align ─► features/build ─► model/walk_forward
-Yahoo Finance ─► ingest/prices ────┘     (lexicon|LLM)   (no look-ahead)   (features+target)  (baselines, ablation)
-                                                                                 │
-                                       features/levels (support/resistance) ─────┴─► report/summary ─► report/build_report (HTML)
+Apify actors ─────► ingest/social ──┐                  ┌─► nlp/relevance (spam filter)
+Exa API ──────────► ingest/exa_news ┼─► ingest/snapshot ┤
+Yahoo / Apify ────► ingest/prices ──┘   (saved for       └─► nlp/sentiment (lexicon · free models · auto bake-off · LLM)
+                                         make replay)                │
+features/align (no look-ahead) ─► features/build ─► model/walk_forward (baselines, ablation, CIs)
+features/levels (support/resistance) ─► report/summary ─► report/build_report (HTML) + README Results
 ```
 
 Every API response is cached under `data/raw/`, so re-running never re-spends credits.
@@ -60,7 +61,7 @@ in an adult ad, "美团" coupon spam). `nlp/relevance.py` drops known spam templ
 contains a market or company-finance word (Naver board posts are on-topic by construction).
 
 **Sentiment.** Each post gets `sentiment ∈ [-1,1]`, `direction`, `confidence` and `author_position`.
-Four interchangeable scorers share one interface (`--scorer`):
+Five interchangeable scorers share one interface (`--scorer`):
 
 | Scorer | What it is | Cost |
 |---|---|---|
@@ -77,6 +78,8 @@ and the scorers against 80 hand-labelled live posts (`data/eval/labelled_posts.c
 |---|---|
 | Share of scraped posts that are on-topic, no filter | 56% |
 | Precision with the relevance filter / recall | 83% / 98% |
+
+First comparison (scores stored from the first live run; the full bake-off of all models is in Results):
 
 | Scorer (45 relevant posts) | 3-class accuracy | Accuracy on bullish/bearish posts |
 |---|---|---|
@@ -210,8 +213,8 @@ flattered by being picked on the same posts it is scored on):
 - Futu/Moomoo and AAStocks comment boards have no Apify actor, so Hong Kong uses LIHKG + Telegram instead.
 - LIHKG stock talk lives in the replies of long market threads; only the first 100 replies of the 3 busiest
   threads are read (cost cap), and replies are tied to a stock by name matching (e.g. 小米 can also mean the phone).
-- On busy Korean stocks the newest 150 Naver posts may span only a day or two (a cost cap), so Naver
-  mention counts are a recent sample, not a 10-day census.
+- On busy Korean stocks the newest 150 Naver posts spanned only 2-3 hours (a cost cap), so Naver mention
+  counts are a recent sample, not a 10-day census, and Naver is kept out of the time-series features.
 - Lexicon sentiment misses sarcasm and slang; the LLM scorer is better but costs money.
 - Bars cut short by the HKEX lunch break are approximated.
 - The free Apify plan (5 USD) was used up while building; `make replay` reproduces the results without it.
@@ -226,7 +229,7 @@ make replay                   # last live run's saved data, no keys or credits
 make demo                     # synthetic, no keys
 cp .env.example .env          # add APIFY_TOKEN and EXA_API_KEY
 make run                      # live, lexicon sentiment
-make run-nli                  # live, hybrid sentiment (downloads a ~0.5 GB model once)
+make run-nli                  # live, automatic choice among free sentiment models (downloads them once)
 python -m sentiment_agent.evaluate_sentiment   # accuracy of the filter and scorers on hand labels
 make run-llm                  # live, LLM sentiment (needs ANTHROPIC_API_KEY)
 make check                    # lint + tests
@@ -250,11 +253,14 @@ Inputs, fields used, prices and known gaps: `docs/ACTORS.md`.
 
 ```
 sentiment_agent/
-  config.py  schemas.py  cache.py  run_pipeline.py
-  ingest/    apify_runner.py  social.py  exa_news.py  prices.py  demo_data.py
-  nlp/       sentiment.py
+  config.py  schemas.py  cache.py  run_pipeline.py  evaluate_sentiment.py
+  ingest/    apify_runner.py  social.py  exa_news.py  prices.py  snapshot.py  demo_data.py
+  nlp/       relevance.py  sentiment.py
   features/  align.py  build.py  levels.py
   model/     walk_forward.py
-  report/    summary.py  build_report.py
-tests/       test_no_lookahead.py  test_components.py  fixtures/ (one real-format item per actor)
+  report/    summary.py  build_report.py  readme_results.py
+tests/       test_no_lookahead.py  test_components.py  test_apify_runner.py  test_replay.py
+             fixtures/ (one real-format item per actor)
+data/        eval/labelled_posts.csv (80 hand-labelled posts) · snapshot/ (last live run, for make replay)
+reports/     report.html · summary_*.csv · metrics_*.csv · sentiment_bakeoff.csv · run_log.txt
 ```
