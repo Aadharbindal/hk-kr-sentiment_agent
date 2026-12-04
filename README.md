@@ -10,6 +10,7 @@ It produces a ranked, interactive **visual report** per exchange.
 > **Reproduce the live results with no keys and no credits:** `make setup && make replay` (reruns sentiment,
 > alignment, model and report on the data saved by the last live run, `data/snapshot/`).
 > **Synthetic demo:** `make demo` → `reports/report_demo.html`.
+> **Presentation:** [13-slide summary deck](docs/presentation.pdf) (PDF, opens on GitHub) · [PowerPoint](docs/presentation.pptx)
 
 ---
 
